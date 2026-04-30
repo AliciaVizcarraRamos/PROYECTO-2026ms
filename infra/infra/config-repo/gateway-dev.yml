@@ -1,0 +1,61 @@
+server:
+  port: 7091
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:7081/eureka
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: catalogo-route
+          uri: lb://catalogo
+          predicates:
+            - Path=/api/v1/categorias/**
+
+        - id: catalogo-instancia
+          uri: lb://catalogo
+          predicates:
+            - Path=/api/v1/catalogo/instancia
+
+        # Swagger/OpenAPI: incluye swagger-ui.html (config de catálogo) y cabeceras para que springdoc genere URLs bajo /catalogo
+        - id: catalogo-swagger
+          uri: lb://catalogo
+          predicates:
+            - Path=/catalogo/swagger-ui/**,/catalogo/swagger-ui.html,/catalogo/v3/api-docs,/catalogo/v3/api-docs/**
+          filters:
+            - RewritePath=/catalogo/(?<segment>.*), /${segment}
+            - SetRequestHeader=X-Forwarded-Prefix, /catalogo
+            - SetRequestHeader=X-Forwarded-Host, localhost:7091
+            - SetRequestHeader=X-Forwarded-Proto, http
+
+        - id: producto-route
+          uri: lb://producto
+          predicates:
+            - Path=/api/v1/productos/**
+
+        - id: producto-instancia
+          uri: lb://producto
+          predicates:
+            - Path=/api/v1/producto/instancia
+
+        - id: producto-swagger
+          uri: lb://producto
+          predicates:
+            - Path=/producto/swagger-ui/**,/producto/swagger-ui.html,/producto/v3/api-docs,/producto/v3/api-docs/**
+          filters:
+            - RewritePath=/producto/(?<segment>.*), /${segment}
+            - SetRequestHeader=X-Forwarded-Prefix, /producto
+            - SetRequestHeader=X-Forwarded-Host, localhost:7091
+            - SetRequestHeader=X-Forwarded-Proto, http
+
+        # La raíz del gateway no tiene handler; redirige a la documentación de catálogo
+        - id: root-to-catalogo-swagger
+          uri: no://op
+          predicates:
+            - Path=/
+          filters:
+            - RedirectTo=302, http://localhost:7091/catalogo/swagger-ui.html
+
