@@ -1,0 +1,44 @@
+server:
+  port: 8081
+  # Necesario detrás del API Gateway: springdoc y enlaces usan el prefijo /catalogo (X-Forwarded-*)
+  forward-headers-strategy: framework
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:7081/eureka
+  instance:
+    prefer-ip-address: true
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3307/db_catalogo?useSSL=false&serverTimezone=America/Lima&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  flyway:
+    enabled: false
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  devtools:
+    restart:
+      enabled: true
+    livereload:
+      enabled: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.upeu.catalogo: DEBUG
