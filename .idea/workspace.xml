@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8517a05b-6256-45c2-9e67-9e4c00d30262" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/infra/catalogo-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/infra/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/config-repo/catalogo-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/infra/config-repo/catalogo-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/config-repo/catalogo-prod.yml" beforeDir="false" afterPath="$PROJECT_DIR$/infra/config-repo/catalogo-prod.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/config-server/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/infra/config-server/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/infra/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/catalogo/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/services/catalogo/.env.example" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/catalogo/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/services/catalogo/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/catalogo/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/services/catalogo/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/catalogo/src/main/java/com/upeu/catalogo/CatalogoApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/catalogo/src/main/java/com/upeu/catalogo/CatalogoApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/catalogo/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/services/catalogo/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/catalogo/src/test/java/com/upeu/catalogo/CatalogoApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/services/catalogo/src/test/java/com/upeu/catalogo/CatalogoApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/services/catalogo" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="3CGl1rQnN2SyXGfzNquh4wGZHEu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ConfigServerApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "tarea/avance",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/ms/ProyectosMS2026"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8517a05b-6256-45c2-9e67-9e4c00d30262" name="Changes" comment="" />
+      <created>1776019576024</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776019576024</updated>
+    </task>
+    <servers />
+  </component>
+</project>
